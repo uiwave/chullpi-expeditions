@@ -18,7 +18,7 @@ export default function HeroSection() {
       />
       <div className="absolute inset-0 -z-10 bg-black/40" />
       <div className="uw-container relative w-full">
-        <div className="mx-auto flex max-w-3xl flex-col items-center text-center md:mx-0 md:items-start md:text-left">
+        <div className="mx-auto flex max-w-5xl flex-col items-center text-center md:mx-0 md:items-start md:text-left">
           <p className="font-decoration text-[clamp(1.5rem,1.2rem+1.5vw,2.5rem)] leading-none">
             {t("subtitle")}
           </p>
