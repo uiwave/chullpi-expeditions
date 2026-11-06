@@ -3,7 +3,7 @@ export const siteConfig = {
 
   contact: {
     phone: 940468520,
-    email: "reservas@chullpiexpeditions.com",
+    email: "chullpiexpeditions@gmail.com  ",
     address: "Cusco, Perú",
   },
 
@@ -12,6 +12,6 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/chullpi_expeditions/",
     tiktok: "https://www.tiktok.com/@chullpiexpeditions",
     tripadvisor:
-      "https://www.tripadvisor.com/Attraction_Review-g294314-d33045365-Reviews-Chullpi_Expeditions-Cusco_Cusco_Region.html",
+      "https://www.tripadvisor.es/Attraction_Review-g294314-d33073539-Reviews-CHULLPI_EXPEDITIONS_S_A_C-Cusco_Cusco_Region.html",
   },
 } as const;

@@ -102,8 +102,8 @@ export function Header() {
               </ul>
             </nav>
 
-            <div className="relative flex items-center gap-4">
-              <div className="hidden items-center gap-2.5 sm:flex">
+            <div className="relative flex items-center gap-2 sm:gap-4">
+              <div className="flex items-center gap-1.5 sm:gap-2.5">
                 {HEADER_SOCIALS.map(({ href, Icon, label }) => (
                   <a
                     key={label}
@@ -111,11 +111,18 @@ export function Header() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={label}
-                    className="border-border/60 text-secondary hover:border-primary hover:bg-primary flex size-9 cursor-pointer items-center justify-center rounded-full border bg-white transition-all duration-300 hover:scale-110 hover:text-white"
+                    className="border-border/60 text-secondary hover:border-primary hover:bg-primary flex size-8 cursor-pointer items-center justify-center rounded-full border bg-white transition-all duration-300 hover:scale-110 hover:text-white sm:size-9"
                   >
                     <Icon aria-hidden="true" className="size-4" />
                   </a>
                 ))}
+                <img
+                  src="/images/bg/100.webp"
+                  alt="100% Premium Quality Guaranteed"
+                  width={288}
+                  height={288}
+                  className="size-8 shrink-0 object-contain sm:size-9"
+                />
               </div>
 
               <button
