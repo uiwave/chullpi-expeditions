@@ -1,5 +1,6 @@
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
 export default function RootLayout({
   children,
@@ -11,6 +12,7 @@ export default function RootLayout({
       <Header />
       <main>{children}</main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }
