@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { cn } from "cn";
 import TourCardPopular from "@/components/v2/TourCardPopular";
 import Heading from "@/components/uiwave/Heading";
 import { useTranslations } from "next-intl";
@@ -6,6 +10,7 @@ import {
   Carousel,
   CarouselContent,
   CarouselItem,
+  type CarouselApi,
 } from "@/components/ui/carousel";
 import Image from "next/image";
 
@@ -16,6 +21,24 @@ interface Props {
 export default function PopularToursSection({ tours }: Props) {
   const t = useTranslations("home.machupicchuFeatured");
   const popularTours = tours.filter((tour) => tour.popular);
+  const [api, setApi] = useState<CarouselApi>();
+  const [selectedIndex, setSelectedIndex] = useState(0);
+
+  useEffect(() => {
+    if (!api) return;
+
+    const onSelect = () => setSelectedIndex(api.selectedScrollSnap());
+    const frame = requestAnimationFrame(onSelect);
+
+    api.on("select", onSelect);
+    api.on("reInit", onSelect);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      api.off("select", onSelect);
+      api.off("reInit", onSelect);
+    };
+  }, [api]);
 
   return (
     <section className="relative w-full pt-16 pb-12 lg:pt-30 lg:pb-20">
@@ -38,6 +61,7 @@ export default function PopularToursSection({ tours }: Props) {
         />
         <div>
           <Carousel
+            setApi={setApi}
             opts={{
               align: "start",
             }}
@@ -53,6 +77,30 @@ export default function PopularToursSection({ tours }: Props) {
                 </CarouselItem>
               ))}
             </CarouselContent>
+
+            {popularTours.length > 1 && (
+              <div className="mt-6 flex items-center justify-center gap-1 lg:hidden">
+                {popularTours.map((tour, idx) => (
+                  <button
+                    key={tour.slug}
+                    type="button"
+                    onClick={() => api?.scrollTo(idx)}
+                    aria-label={t("goToSlide", { n: idx + 1 })}
+                    aria-current={selectedIndex === idx || undefined}
+                    className="flex size-8 cursor-pointer items-center justify-center"
+                  >
+                    <span
+                      className={cn(
+                        "size-2.5 rounded-full transition-all duration-300",
+                        selectedIndex === idx
+                          ? "bg-primary scale-125"
+                          : "border-primary/40 border bg-transparent",
+                      )}
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
           </Carousel>
         </div>
       </div>

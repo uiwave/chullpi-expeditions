@@ -54,7 +54,8 @@
     "machupicchuFeatured": {
       "subtitle": "Must-see highlights of the world wonder",
       "title": "Most Requested Machu Picchu Tours",
-      "description": "Explore our top-rated experiences to visit the Inca citadel. We guarantee daily departures, optimized itineraries, and the best service to make your trip an unforgettable memory."
+      "description": "Explore our top-rated experiences to visit the Inca citadel. We guarantee daily departures, optimized itineraries, and the best service to make your trip an unforgettable memory.",
+      "goToSlide": "Go to slide {n}"
     },
     "about": {
       "subtitle": "About Us",

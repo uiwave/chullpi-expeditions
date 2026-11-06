@@ -71,7 +71,7 @@ export async function Footer() {
 
             {/* Widget: Quick Links */}
             <div>
-              <h3 className="font-heading mb-[30px] text-2xl font-semibold text-white">
+              <h3 className="font-heading mb-7.5 text-2xl font-semibold text-white">
                 {t("quickLinks")}
               </h3>
               <ul>
@@ -79,7 +79,7 @@ export async function Footer() {
                   <li key={item.id}>
                     <Link
                       href={item.href}
-                      className="relative mb-[21px] block w-max pl-5 text-base font-normal text-white transition-colors before:absolute before:top-0 before:left-0 before:font-bold before:content-['›'] last:mb-0 hover:text-white/75"
+                      className="relative mb-5.25 block w-max pl-5 text-base font-normal text-white transition-colors before:absolute before:top-0 before:left-0 before:font-bold before:content-['›'] last:mb-0 hover:text-white/75"
                     >
                       {tHeader(item.label)}
                     </Link>
@@ -90,10 +90,10 @@ export async function Footer() {
 
             {/* Widget: Address */}
             <div>
-              <h3 className="font-heading mb-[30px] text-2xl font-semibold text-white">
+              <h3 className="font-heading mb-7.5 text-2xl font-semibold text-white">
                 {t("addressTitle")}
               </h3>
-              <div className="space-y-[18px]">
+              <div className="space-y-4.5">
                 <div className="group flex gap-4">
                   <span className="text-primary group-hover:bg-secondary flex size-10 shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover:text-white">
                     <Phone className="size-4" aria-hidden="true" />
@@ -129,10 +129,10 @@ export async function Footer() {
 
             {/* Widget: Instagram */}
             <div>
-              <h3 className="font-heading mb-[30px] text-2xl font-semibold text-white">
+              <h3 className="font-heading mb-7.5 text-2xl font-semibold text-white">
                 {t("instagramTitle")}
               </h3>
-              <div className="grid max-w-[312px] grid-cols-3 gap-3">
+              <div className="grid max-w-78 grid-cols-3 gap-3">
                 {INSTAGRAM_POSTS.map((src) => (
                   <a
                     key={src}
@@ -161,7 +161,7 @@ export async function Footer() {
       </div>
 
       {/* Copyright */}
-      <div className="bg-primary py-[18px]">
+      <div className="bg-primary py-4.5">
         <div className="uw-container">
           <p className="text-center text-sm text-white md:text-left">
             Copyright {year}{" "}

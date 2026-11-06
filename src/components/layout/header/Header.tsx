@@ -10,11 +10,21 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { NAV_ITEMS } from "@/data/navItems";
 import { siteConfig } from "@/site";
-import Button from "@/components/uiwave/Button";
+import { FaTripadvisor } from "react-icons/fa";
+import { FaFacebookF, FaTiktok } from "react-icons/fa6";
+
+const HEADER_SOCIALS = [
+  {
+    href: siteConfig.social.tripadvisor,
+    Icon: FaTripadvisor,
+    label: "TripAdvisor",
+  },
+  { href: siteConfig.social.tiktok, Icon: FaTiktok, label: "TikTok" },
+  { href: siteConfig.social.facebook, Icon: FaFacebookF, label: "Facebook" },
+];
 
 export function Header() {
   const t = useTranslations("header");
-  const tCommon = useTranslations("common");
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -93,13 +103,20 @@ export function Header() {
             </nav>
 
             <div className="relative flex items-center gap-4">
-              <Button
-                label={tCommon("bookNow")}
-                href={ROUTES.TOURS}
-                variant="secondary"
-                size="md"
-                className="hidden xl:flex"
-              />
+              <div className="hidden items-center gap-2.5 sm:flex">
+                {HEADER_SOCIALS.map(({ href, Icon, label }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    className="border-border/60 text-secondary hover:border-primary hover:bg-primary flex size-9 cursor-pointer items-center justify-center rounded-full border bg-white transition-all duration-300 hover:scale-110 hover:text-white"
+                  >
+                    <Icon aria-hidden="true" className="size-4" />
+                  </a>
+                ))}
+              </div>
 
               <button
                 type="button"

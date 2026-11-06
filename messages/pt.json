@@ -54,7 +54,8 @@
     "machupicchuFeatured": {
       "subtitle": "Os imperdíveis da maravilha do mundo",
       "title": "Os Tours para Machu Picchu Mais Procurados",
-      "description": "Explore nossas experiências mais aclamadas para visitar a cidadela inca. Garantimos saídas diárias, itinerários otimizados e o melhor serviço para tornar sua viagem inesquecível."
+      "description": "Explore nossas experiências mais aclamadas para visitar a cidadela inca. Garantimos saídas diárias, itinerários otimizados e o melhor serviço para tornar sua viagem inesquecível.",
+      "goToSlide": "Ir para o slide {n}"
     },
     "about": {
       "subtitle": "Sobre Nós",
