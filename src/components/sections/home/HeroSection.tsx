@@ -32,12 +32,12 @@ export default function HeroSection() {
               variant="primary"
               size="lg"
             />
-            <Button
+            {/* <Button
               label={t("actions.bookAirbnb")}
               href={ROUTES.AIRBNB}
               variant="outlet"
               size="lg"
-            />
+            /> */}
           </div>
         </div>
       </div>

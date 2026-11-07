@@ -4,10 +4,10 @@
   "image": "pichu-5.jpg",
   "title": "Tour en ATV por el Valle Rojo y la Montaña Arco Iris con comidas",
   "price": 69,
-  "type": "Ticket",
-  "typeKey": "ticket",
+  "type": "Daily Tour",
+  "typeKey": "daily-tour",
   "duration": "Mas de 6 horas",
-  "popular": true,
+  "popular": false,
   "description": [
     {
       "text": "Experimente la aventura andina definitiva combinando emocionantes paseos en ATV con impresionantes paisajes naturales. Explora el Valle Rojo, Rainbow Mountain y Vinicunca mientras disfrutas de entradas incluidas, almuerzo buffet y desayuno. Viaja con seguridad a grandes alturas con un guía local profesional que comparte conocimientos culturales y garantiza una experiencia memorable. Perfecto para los amantes de la aventura y la naturaleza, este tour ofrece una manera única de conectarse con los Andes y crear recuerdos inolvidables."

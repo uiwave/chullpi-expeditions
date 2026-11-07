@@ -4,10 +4,10 @@
   "image": "pichu-5.jpg",
   "title": "ATV Tour of the Red Valley and Rainbow Mountain with meals",
   "price": 69,
-  "type": "Ticket",
-  "typeKey": "ticket",
+  "type": "Day Tour",
+  "typeKey": "daily-tour",
   "duration": "More than 6 hours",
-  "popular": true,
+  "popular": false,
   "description": [
     {
       "text": "Experience the ultimate Andean adventure combining thrilling ATV rides with stunning natural landscapes. Explore the Red Valley, Rainbow Mountain and Vinicunca while enjoying included entrance tickets, buffet lunch and breakfast. Travel safely at high altitudes with a professional local guide who shares cultural knowledge and ensures a memorable experience. Perfect for adventure and nature lovers, this tour offers a unique way to connect with the Andes and create unforgettable memories."

@@ -4,10 +4,10 @@
   "image": "pichu-5.jpg",
   "title": "Tour de ATV pelo Vale Vermelho e Montanha Arco-Íris com refeições",
   "price": 69,
-  "type": "Ingresso",
-  "typeKey": "ticket",
+  "type": "Tour Diário",
+  "typeKey": "daily-tour",
   "duration": "Mais de 6 horas",
-  "popular": true,
+  "popular": false,
   "description": [
     {
       "text": "Viva a aventura andina definitiva combinando emocionantes passeios de ATV com impressionantes paisagens naturais. Explore o Vale Vermelho, a Montanha Arco-Íris e o Vinicunca enquanto desfruta de ingressos incluídos, almoço buffet e café da manhã. Viaje com segurança em grandes altitudes com um guia local profissional que compartilha conhecimentos culturais e garante uma experiência memorável. Perfeito para amantes da aventura e da natureza, este passeio oferece uma maneira única de se conectar com os Andes e criar memórias inesquecíveis."
