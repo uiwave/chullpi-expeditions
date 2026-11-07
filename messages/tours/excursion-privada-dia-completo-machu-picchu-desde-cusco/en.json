@@ -1,0 +1,98 @@
+{
+  "slug": "excursion-privada-dia-completo-machu-picchu-desde-cusco",
+  "destination": "Cusco",
+  "image": "pichu-6.jpg",
+  "title": "Full-Day Private Machu Picchu Tour by Panoramic Train from Cusco",
+  "price": 3955.6,
+  "currency": "S/",
+  "type": "Ticket",
+  "typeKey": "ticket",
+  "duration": "15 hours 40 minutes",
+  "popular": true,
+  "description": [
+    {
+      "text": "What makes this tour unique is the commitment to authentic, personalized experiences. Unlike standard group tours, we keep groups small to guarantee individual attention and a more meaningful connection with your local guide."
+    },
+    {
+      "text": "You will enjoy a seamless journey from Cusco to Machu Picchu with all the logistics carefully arranged, from hotel pickup and train tickets to the guided exploration of the Citadel. The experienced guide shares not only facts but the spiritual and cultural essence of this sacred place."
+    },
+    {
+      "text": "With Chullpi Expeditions, you will travel comfortably, learn deeply, and experience Machu Picchu the way it was meant to be: with respect, passion and a true sense of wonder."
+    }
+  ],
+  "shortItinerary": [
+    {
+      "text": "Tour itinerary:",
+      "items": [
+        "Hotel pickup (Cusco historic center) between 3:30 a.m. and 4:00 a.m.",
+        "Scenic transfer to Ollantaytambo and boarding of the tourist train to Aguas Calientes.",
+        "Bus (Consettur) from Aguas Calientes to the Machu Picchu Citadel.",
+        "Private guided visit of approximately 3 hours through Machu Picchu: Temple of the Sun, Temple of the Three Windows and main highlights.",
+        "Free time for photos and optional lunch in Aguas Calientes.",
+        "Return by panoramic train and bus to Cusco, arriving in the evening."
+      ]
+    }
+  ],
+  "itinerary": [
+    {
+      "title": "Machu Picchu",
+      "subtitle": "Machu Picchu, Sacred Valley, Cusco Region",
+      "paragraphs": [
+        {
+          "text": "Discover the magic of Machu Picchu on a full-day guided adventure from Cusco. Start early with hotel pickup and a scenic drive to Ollantaytambo, where you will board a panoramic train to Aguas Calientes. Admire the stunning Andean landscapes along the way."
+        },
+        {
+          "text": "Upon arrival, take a short bus ride up to the Machu Picchu Citadel and explore this UNESCO World Heritage Site with your professional guide. Visit key attractions such as the Temple of the Sun and the Temple of the Three Windows while learning about the fascinating Inca history and culture."
+        },
+        {
+          "text": "Enjoy free time to capture incredible photos or simply absorb the spiritual energy of the site before returning to Aguas Calientes for lunch (optional). In the afternoon, travel back to Cusco by train and bus, arriving in the evening after an unforgettable day in the Andes."
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "text": "Included services:",
+      "items": [
+        "Round-trip transfer between the hotel and the train station",
+        "Round-trip tourist train Ollantaytambo – Machu Picchu – Ollantaytambo",
+        "Round-trip bus to Machu Picchu (Consettur service)",
+        "Machu Picchu entrance ticket",
+        "Private bilingual guide",
+        "Private transfer from Ollantaytambo to the hotel in Cusco"
+      ]
+    }
+  ],
+  "notIncluded": [
+    {
+      "text": "Not included services:",
+      "items": [
+        "Meals not mentioned in the itinerary",
+        "Personal expenses",
+        "Tips / gratuities"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Additional and important information:",
+      "items": [
+        "Free cancellation: full refund if canceled up to 24 hours before the experience starts (local time).",
+        "Book now and pay later: secure your spot while keeping flexibility.",
+        "Allowed ages: 3 to 99 years old.",
+        "Duration: 15 h 40 m. Start time: check availability.",
+        "Mobile ticket accepted.",
+        "Offered in: Spanish, English and 3 more languages.",
+        "Meeting point: Plaza Regocijo, Historic Center, Cusco. Arrive 15 minutes before departure time; the guide waits at the square holding a sign that reads \"CHULLPI EXPEDITIONS\" with the lead traveler's name.",
+        "Pickup included only at hotels in downtown Cusco (be ready in the lobby 10 minutes before pickup, between 3:30 a.m. and 4:00 a.m.). If your hotel is outside the city center, the nearest meeting point will be coordinated after confirming your booking.",
+        "Provide the hotel name and address when booking. The activity ends at the meeting point.",
+        "You will receive a confirmation at the time of booking.",
+        "Not recommended for travelers with back problems, pregnant travelers, or people with heart conditions or other serious medical issues. A moderate fitness level is required.",
+        "Not wheelchair accessible.",
+        "This experience requires good weather. If canceled due to bad weather, you will be offered another date or a full refund.",
+        "This is a private tour: only your group will participate."
+      ]
+    }
+  ],
+  "additionals": []
+}

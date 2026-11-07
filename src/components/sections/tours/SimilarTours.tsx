@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ROUTES } from "@/config/routes";
 import type { Tour } from "@/types/Tour";
+import { formatPrice } from "@/lib/format-price";
 
 interface SimilarToursProps {
   tours: Tour[];
@@ -41,7 +42,7 @@ export default async function SimilarTours({ tours }: SimilarToursProps) {
                 </h3>
                 <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
                   <span className="text-primary font-semibold">
-                    ${tour.price}
+                    {formatPrice(tour.price, tour.currency)}
                   </span>
                   <span className="text-foreground inline-flex items-center gap-1">
                     <Clock className="size-3" aria-hidden="true" />

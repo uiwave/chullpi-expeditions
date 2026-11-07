@@ -51,6 +51,7 @@ const TOUR_SLUGS = [
   "tour-2-dias-machu-picchu-guia-privado",
   "circuito-2-machu-picchu-todo-incluido-tren-transporte-guia",
   "tour-atv-cuatrimoto-valle-rojo-montana-arco-iris",
+  "excursion-privada-dia-completo-machu-picchu-desde-cusco",
 ] as const;
 
 export type TourSlug = (typeof TOUR_SLUGS)[number];

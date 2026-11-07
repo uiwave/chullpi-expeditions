@@ -35,6 +35,7 @@ export interface Tour {
   image: string;
   title: string;
   price: number;
+  currency?: string;
   type: string;
   typeKey: string;
   duration: string;

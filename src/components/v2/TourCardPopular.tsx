@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Tour } from "@/types/Tour";
 import { ROUTES } from "@/config/routes";
+import { formatPrice } from "@/lib/format-price";
 import Button from "../uiwave/Button";
 
 interface Props {
@@ -32,7 +33,9 @@ export default function TourCardPopular({ data }: Props) {
         </h3>
 
         <div className="flex items-baseline gap-1">
-          <span className="text-xl font-medium">${data.price}</span>
+          <span className="text-xl font-medium">
+            {formatPrice(data.price, data.currency)}
+          </span>
           <span className="text-lg font-normal">/{t("perPerson")}</span>
         </div>
 

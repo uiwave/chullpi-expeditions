@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Tour } from "@/types/Tour";
 import { Link } from "@/i18n/navigation";
+import { formatPrice, priceCode } from "@/lib/format-price";
 
 interface Props {
   data: Tour;
@@ -45,9 +46,11 @@ export default function CardReserva({ data }: Props) {
           </span>
           <div className="flex items-baseline gap-1">
             <span className="text-3xl leading-none font-bold">
-              ${data.price}
+              {formatPrice(data.price, data.currency)}
             </span>
-            <span className="text-xs font-bold uppercase">USD</span>
+            <span className="text-xs font-bold uppercase">
+              {priceCode(data.currency)}
+            </span>
           </div>
         </div>
 

@@ -17,6 +17,7 @@ import {
   toParagraphBlocks,
 } from "@/lib/tour-content";
 import { cn } from "cn";
+import { formatPrice } from "@/lib/format-price";
 import {
   getTourBySlug,
   getTours,
@@ -156,7 +157,7 @@ export default async function TourDetailPage({ params }: Props) {
             </h2>
             <p className="text-foreground mb-10 text-base leading-relaxed">
               <span className="text-primary text-2xl font-semibold">
-                ${tour.price}
+                {formatPrice(tour.price, tour.currency)}
               </span>
               /{tCommon("perPerson")}
             </p>
@@ -248,7 +249,11 @@ export default async function TourDetailPage({ params }: Props) {
           </div>
 
           <aside className="space-y-6 lg:sticky lg:top-24 lg:col-span-4">
-            <BookingSidebar tourTitle={tour.title} price={tour.price} />
+            <BookingSidebar
+              tourTitle={tour.title}
+              price={tour.price}
+              currency={tour.currency}
+            />
             <SimilarTours tours={similar} />
           </aside>
         </div>

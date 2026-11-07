@@ -6,10 +6,12 @@ import { useTranslations } from "next-intl";
 import { ArrowRight, Send, X } from "lucide-react";
 import { cn } from "cn";
 import { siteConfig } from "@/site";
+import { formatPrice } from "@/lib/format-price";
 
 interface BookingSidebarProps {
   tourTitle: string;
   price: number;
+  currency?: string;
 }
 
 const fieldClass =
@@ -19,6 +21,7 @@ const labelClass = "text-secondary mb-1.5 block text-sm font-medium";
 export default function BookingSidebar({
   tourTitle,
   price,
+  currency,
 }: BookingSidebarProps) {
   const t = useTranslations("tours.details.bookingWidget");
   const tCommon = useTranslations("common");
@@ -101,7 +104,9 @@ export default function BookingSidebar({
     <>
       <div className="bg-card border-border rounded-2xl border p-6">
         <div className="mb-5 flex items-baseline gap-1">
-          <span className="text-primary text-2xl font-semibold">${price}</span>
+          <span className="text-primary text-2xl font-semibold">
+            {formatPrice(price, currency)}
+          </span>
           <span className="text-foreground text-base">
             /{tCommon("perPerson")}
           </span>
