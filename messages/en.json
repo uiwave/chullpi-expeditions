@@ -22,6 +22,7 @@
     "nav": {
       "home": "Home",
       "tours": "Destinations",
+      "airbnb": "Airbnb",
       "about": "About Us",
       "contact": "Contact"
     },
@@ -216,6 +217,69 @@
       "description": "Write to us and we'll help you choose the perfect accommodation for your trip to Cusco.",
       "whatsapp": "Ask on WhatsApp",
       "contact": "Contact us"
+    },
+    "gallery": {
+      "title": "Our spaces",
+      "alt": "Accommodation photo {n}"
+    },
+    "tariff": {
+      "subtitle": "Rate sheet",
+      "title": "Nightly Rates",
+      "description": "Nightly rates in US dollars (USD), depending on the room type and number of guests.",
+      "roomHeader": "Room type / Guests",
+      "priceHeader": "Price per night",
+      "matrimonial": "Matrimonial room (2 people)",
+      "double": "Double room (2 people)",
+      "group": "{n, plural, one {# person} other {# people}}",
+      "note": "Maximum capacity: 9 guests. Parking is subject to availability and prior reservation."
+    },
+    "location": {
+      "subtitle": "Location",
+      "title": "Privileged Location in the Historic Center of Cusco",
+      "description": "Our accommodation is strategically located at Paradero Correo, just 2 blocks from Plaza de Armas in Cusco, in a central and easily accessible area.",
+      "nearbyTitle": "Just minutes away you will find",
+      "nearby": {
+        "plaza": "Plaza de Armas of Cusco: just 2 blocks away.",
+        "shops": "Supermarkets and shops: ideal for shopping during your stay.",
+        "restaurants": "Restaurants and cafés: a wide variety of dining options.",
+        "qoricancha": "Temple of Qoricancha: one of Cusco's most important historical monuments.",
+        "monuments": "Monuments and tourist attractions."
+      }
+    },
+    "apartment": {
+      "subtitle": "The Apartment",
+      "title": "Apartment Features",
+      "description": "The apartment has a fully equipped living room, dining room and kitchen. It features three bedrooms, each with a private bathroom and hot water shower.",
+      "amenitiesTitle": "Amenities",
+      "amenities": {
+        "kitchen": "Fully equipped kitchen",
+        "living": "Furnished living and dining room",
+        "bedrooms": "3 bedrooms with private bathroom and hot water",
+        "wifi": "Wi-Fi",
+        "washer": "Washing machine in the kitchen",
+        "fridge": "Refrigerator",
+        "bar": "Small bar"
+      },
+      "bedsTitle": "Bed Distribution",
+      "beds": {
+        "double": "4 double beds for 2 people each",
+        "single": "1 single bed for 1 person",
+        "capacity": "Maximum capacity: 9 guests"
+      }
+    },
+    "garage": {
+      "title": "Garage Service",
+      "description": "If you need space to park your vehicle, we can arrange a spot at the bottom of the building, subject to prior coordination and reservation.",
+      "note": "We recommend requesting it in advance to confirm parking availability."
+    },
+    "conditions": {
+      "title": "Conditions",
+      "items": {
+        "nightly": "Nightly rates depending on the number of guests.",
+        "currency": "Prices in US dollars (USD).",
+        "capacity": "Maximum capacity of 9 people.",
+        "parking": "Parking is subject to availability and prior reservation."
+      }
     }
   },
   "contact": {
@@ -247,6 +311,10 @@
         "tourType": "Select tour type",
         "message": "Message or inquiry"
       }
+    },
+    "map": {
+      "aria": "Location map",
+      "openLink": "View on Google Maps"
     }
   },
   "footer": {

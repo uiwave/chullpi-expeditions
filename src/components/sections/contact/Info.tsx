@@ -48,6 +48,12 @@ export default function Info() {
             >
               +51 {siteConfig.contact.phone}
             </a>
+            <a
+              href={`tel:+51${siteConfig.contact.emergency}`}
+              className="text-foreground hover:text-primary mt-1 block text-base leading-relaxed transition-colors"
+            >
+              +51 {siteConfig.contact.emergency}
+            </a>
           </InfoCard>
           <InfoCard icon={Mail} title={t("emailTitle")}>
             {siteConfig.contact.email}

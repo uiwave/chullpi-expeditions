@@ -22,6 +22,7 @@
     "nav": {
       "home": "Inicio",
       "tours": "Destinos",
+      "airbnb": "Airbnb",
       "about": "Nosotros",
       "contact": "Contacto"
     },
@@ -216,6 +217,69 @@
       "description": "Escríbenos y te ayudamos a elegir el alojamiento ideal para tu viaje al Cusco.",
       "whatsapp": "Consultar por WhatsApp",
       "contact": "Contáctanos"
+    },
+    "gallery": {
+      "title": "Nuestros espacios",
+      "alt": "Fotografía {n} del alojamiento"
+    },
+    "tariff": {
+      "subtitle": "Tarifario",
+      "title": "Precios por Noche",
+      "description": "Tarifas por noche en dólares americanos (USD), según el tipo de habitación y la cantidad de huéspedes.",
+      "roomHeader": "Tipo de habitación / Huéspedes",
+      "priceHeader": "Precio por noche",
+      "matrimonial": "Habitación matrimonial (2 personas)",
+      "double": "Habitación doble (2 personas)",
+      "group": "{n, plural, one {# persona} other {# personas}}",
+      "note": "Capacidad máxima de 9 huéspedes. El estacionamiento está sujeto a disponibilidad y reserva previa."
+    },
+    "location": {
+      "subtitle": "Ubicación",
+      "title": "Ubicación Privilegiada en el Centro Histórico de Cusco",
+      "description": "Nuestro alojamiento se encuentra estratégicamente ubicado en el Paradero Correo, a tan solo 2 cuadras de la Plaza de Armas de Cusco, en una zona céntrica y de fácil acceso.",
+      "nearbyTitle": "A pocos minutos encontrarás",
+      "nearby": {
+        "plaza": "Plaza de Armas de Cusco: a solo 2 cuadras.",
+        "shops": "Supermercados y tiendas: ideales para realizar compras durante tu estadía.",
+        "restaurants": "Restaurantes y cafeterías: amplia variedad de opciones gastronómicas.",
+        "qoricancha": "Templo del Qoricancha: uno de los monumentos históricos más importantes de Cusco.",
+        "monuments": "Monumentos y atractivos turísticos."
+      }
+    },
+    "apartment": {
+      "subtitle": "El Departamento",
+      "title": "Características del Departamento",
+      "description": "El departamento cuenta con sala, comedor y cocina completamente equipados. Dispone de tres habitaciones, cada una con baño privado y ducha con agua caliente.",
+      "amenitiesTitle": "Incluye",
+      "amenities": {
+        "kitchen": "Cocina completamente equipada",
+        "living": "Sala y comedor amoblados",
+        "bedrooms": "3 habitaciones con baño privado y agua caliente",
+        "wifi": "Wi-Fi",
+        "washer": "Lavadora en la cocina",
+        "fridge": "Refrigeradora",
+        "bar": "Pequeño bar"
+      },
+      "bedsTitle": "Distribución de Camas",
+      "beds": {
+        "double": "4 camas matrimoniales para 2 personas cada una",
+        "single": "1 cama individual para 1 persona",
+        "capacity": "Capacidad máxima: 9 huéspedes"
+      }
+    },
+    "garage": {
+      "title": "Servicio de Garaje",
+      "description": "Si necesita espacio para estacionar su vehículo, podemos habilitar un lugar en la parte inferior del edificio, previa coordinación y reserva.",
+      "note": "Se recomienda solicitarlo con anticipación para confirmar la disponibilidad del estacionamiento."
+    },
+    "conditions": {
+      "title": "Condiciones",
+      "items": {
+        "nightly": "Tarifas por noche, según la cantidad de huéspedes.",
+        "currency": "Precios expresados en dólares americanos (USD).",
+        "capacity": "Capacidad máxima de 9 personas.",
+        "parking": "El estacionamiento está sujeto a disponibilidad y reserva previa."
+      }
     }
   },
   "contact": {
@@ -247,6 +311,10 @@
         "tourType": "Seleccionar tipo de tour",
         "message": "Mensaje o consulta"
       }
+    },
+    "map": {
+      "aria": "Mapa de ubicación",
+      "openLink": "Ver en Google Maps"
     }
   },
   "footer": {

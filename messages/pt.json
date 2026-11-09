@@ -22,6 +22,7 @@
     "nav": {
       "home": "Início",
       "tours": "Destinos",
+      "airbnb": "Airbnb",
       "about": "Sobre nós",
       "contact": "Contato"
     },
@@ -216,6 +217,69 @@
       "description": "Escreva para nós e ajudaremos você a escolher a hospedagem ideal para sua viagem a Cusco.",
       "whatsapp": "Consultar pelo WhatsApp",
       "contact": "Fale conosco"
+    },
+    "gallery": {
+      "title": "Nossos espaços",
+      "alt": "Foto {n} da hospedagem"
+    },
+    "tariff": {
+      "subtitle": "Tarifário",
+      "title": "Preços por Noite",
+      "description": "Tarifas por noite em dólares americanos (USD), de acordo com o tipo de quarto e a quantidade de hóspedes.",
+      "roomHeader": "Tipo de quarto / Hóspedes",
+      "priceHeader": "Preço por noite",
+      "matrimonial": "Quarto matrimonial (2 pessoas)",
+      "double": "Quarto duplo (2 pessoas)",
+      "group": "{n, plural, one {# pessoa} other {# pessoas}}",
+      "note": "Capacidade máxima: 9 hóspedes. O estacionamento está sujeito a disponibilidade e reserva prévia."
+    },
+    "location": {
+      "subtitle": "Localização",
+      "title": "Localização Privilegiada no Centro Histórico de Cusco",
+      "description": "Nossa hospedagem está estrategicamente localizada no Paradero Correo, a apenas 2 quadras da Plaza de Armas de Cusco, em uma área central e de fácil acesso.",
+      "nearbyTitle": "A poucos minutos você encontrará",
+      "nearby": {
+        "plaza": "Plaza de Armas de Cusco: a apenas 2 quadras.",
+        "shops": "Supermercados e lojas: ideais para compras durante a sua estadia.",
+        "restaurants": "Restaurantes e cafeterias: ampla variedade de opções gastronômicas.",
+        "qoricancha": "Templo do Qoricancha: um dos monumentos históricos mais importantes de Cusco.",
+        "monuments": "Monumentos e atrativos turísticos."
+      }
+    },
+    "apartment": {
+      "subtitle": "O Apartamento",
+      "title": "Características do Apartamento",
+      "description": "O apartamento conta com sala, sala de jantar e cozinha completamente equipadas. Dispõe de três quartos, cada um com banheiro privativo e chuveiro com água quente.",
+      "amenitiesTitle": "Inclui",
+      "amenities": {
+        "kitchen": "Cozinha completamente equipada",
+        "living": "Sala e sala de jantar mobiliadas",
+        "bedrooms": "3 quartos com banheiro privativo e água quente",
+        "wifi": "Wi-Fi",
+        "washer": "Máquina de lavar na cozinha",
+        "fridge": "Geladeira",
+        "bar": "Pequeno bar"
+      },
+      "bedsTitle": "Distribuição das Camas",
+      "beds": {
+        "double": "4 camas de casal para 2 pessoas cada",
+        "single": "1 cama de solteiro para 1 pessoa",
+        "capacity": "Capacidade máxima: 9 hóspedes"
+      }
+    },
+    "garage": {
+      "title": "Serviço de Garagem",
+      "description": "Se precisar de espaço para estacionar seu veículo, podemos disponibilizar uma vaga na parte inferior do edifício, mediante coordenação e reserva prévia.",
+      "note": "Recomendamos solicitar com antecedência para confirmar a disponibilidade do estacionamento."
+    },
+    "conditions": {
+      "title": "Condições",
+      "items": {
+        "nightly": "Tarifas por noite, de acordo com a quantidade de hóspedes.",
+        "currency": "Preços expressos em dólares americanos (USD).",
+        "capacity": "Capacidade máxima de 9 pessoas.",
+        "parking": "O estacionamento está sujeito a disponibilidade e reserva prévia."
+      }
     }
   },
   "contact": {
@@ -247,6 +311,10 @@
         "tourType": "Selecionar tipo de tour",
         "message": "Mensagem ou consulta"
       }
+    },
+    "map": {
+      "aria": "Mapa de localização",
+      "openLink": "Ver no Google Maps"
     }
   },
   "footer": {

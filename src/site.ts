@@ -3,8 +3,9 @@ export const siteConfig = {
 
   contact: {
     phone: 940468520,
+    emergency: 923201376,
     email: "chullpiexpeditions@gmail.com  ",
-    address: "Cusco, Perú",
+    address: "Esq. Av. Garcilaso - Psj. Pumacchupan Nro. 106",
   },
 
   social: {
