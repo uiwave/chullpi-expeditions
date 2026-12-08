@@ -179,7 +179,13 @@
         "whatsappLabel": "WhatsApp number",
         "messageLabel": "Message",
         "messagePlaceholder": "Tell us your questions or special requirements (optional)",
-        "submitButton": "Send via WhatsApp",
+        "channelLabel": "How would you like to send your inquiry?",
+        "whatsappOption": "WhatsApp",
+        "emailOption": "Email",
+        "submitButton": "Send inquiry",
+        "sending": "Sending...",
+        "success": "Inquiry sent! We will get back to you soon.",
+        "error": "Your inquiry could not be sent. Please try again or use WhatsApp.",
         "closeAria": "Close booking form"
       },
       "additionals": "Additional services"

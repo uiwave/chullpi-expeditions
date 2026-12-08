@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useTranslations } from "next-intl";
-import { ArrowRight, Send, X } from "lucide-react";
+import { ArrowRight, Mail, MessageCircle, Send, X } from "lucide-react";
 import { cn } from "cn";
 import { siteConfig } from "@/site";
 import { formatPrice } from "@/lib/format-price";
@@ -26,8 +26,17 @@ export default function BookingSidebar({
   const t = useTranslations("tours.details.bookingWidget");
   const tCommon = useTranslations("common");
   const [open, setOpen] = useState(false);
+  const [channel, setChannel] = useState<"whatsapp" | "email">("whatsapp");
+  const [submitting, setSubmitting] = useState(false);
+  const [result, setResult] = useState<"success" | "error" | null>(null);
   const [minDate, setMinDate] = useState<string | undefined>(undefined);
   const dialogRef = useRef<HTMLDivElement>(null);
+
+  const closeDialog = useCallback(() => {
+    if (submitting) return;
+    setOpen(false);
+    setResult(null);
+  }, [submitting]);
 
   useEffect(() => {
     if (!open) return;
@@ -37,7 +46,7 @@ export default function BookingSidebar({
 
     const handleKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setOpen(false);
+        closeDialog();
         return;
       }
       if (event.key !== "Tab") return;
@@ -71,7 +80,7 @@ export default function BookingSidebar({
       document.removeEventListener("keydown", handleKey);
       previouslyFocused?.focus();
     };
-  }, [open]);
+  }, [open, closeDialog]);
 
   useEffect(() => {
     if (!open) return;
@@ -82,22 +91,59 @@ export default function BookingSidebar({
     };
   }, [open]);
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    const lines = [
-      "*Nueva reserva - Chullpi Expeditions*",
-      "",
-      `Tour: ${tourTitle}`,
-      `Nombre: ${form.get("name")}`,
-      `Email: ${form.get("email")}`,
-      `WhatsApp: ${form.get("phone")}`,
-      `Fecha: ${form.get("date")}`,
-      `Mensaje: ${form.get("message") || "-"}`,
-    ];
-    const url = `https://wa.me/51${siteConfig.contact.phone}?text=${encodeURIComponent(lines.join("\n"))}`;
-    window.open(url, "_blank", "noopener,noreferrer");
-    setOpen(false);
+    const formElement = event.currentTarget;
+    const formData = new FormData(formElement);
+
+    if (channel === "whatsapp") {
+      const lines = [
+        "*Nueva reserva - Chullpi Expeditions*",
+        "",
+        `Tour: ${tourTitle}`,
+        `Nombre: ${formData.get("name")}`,
+        `Email: ${formData.get("email")}`,
+        `WhatsApp: ${formData.get("phone")}`,
+        `Fecha: ${formData.get("date")}`,
+        `Mensaje: ${formData.get("message") || "-"}`,
+      ];
+      const url = `https://wa.me/51${siteConfig.contact.phone}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+      closeDialog();
+      return;
+    }
+
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey) {
+      setResult("error");
+      return;
+    }
+
+    formData.append("access_key", accessKey);
+    formData.append("subject", `Nueva reserva: ${tourTitle}`);
+    formData.append("from_name", "Chullpi Expeditions");
+    setSubmitting(true);
+    setResult(null);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const data: { success?: boolean } = await response.json();
+
+      if (!response.ok || !data.success) {
+        setResult("error");
+        return;
+      }
+
+      formElement.reset();
+      setResult("success");
+    } catch {
+      setResult("error");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -128,7 +174,7 @@ export default function BookingSidebar({
         createPortal(
           <div className="fixed inset-0 z-[100] overflow-y-auto p-4 sm:flex sm:items-center sm:justify-center sm:p-6">
             <div
-              onClick={() => setOpen(false)}
+              onClick={closeDialog}
               className="fixed inset-0 bg-black/70"
               aria-hidden="true"
             />
@@ -151,7 +197,7 @@ export default function BookingSidebar({
                 </div>
                 <button
                   type="button"
-                  onClick={() => setOpen(false)}
+                  onClick={closeDialog}
                   aria-label={t("closeAria")}
                   className="text-foreground hover:text-primary -mt-1 -mr-1 inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors"
                 >
@@ -160,6 +206,56 @@ export default function BookingSidebar({
               </div>
 
               <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+                <fieldset disabled={submitting}>
+                  <legend className={labelClass}>{t("channelLabel")}</legend>
+                  <div className="grid grid-cols-2 gap-3">
+                    <label
+                      className={cn(
+                        "flex cursor-pointer items-center justify-center gap-2 rounded-lg border px-3 py-3 text-sm font-medium transition-colors",
+                        channel === "whatsapp"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "border-border/80 text-secondary hover:border-primary",
+                      )}
+                    >
+                      <input
+                        type="radio"
+                        name="channel"
+                        value="whatsapp"
+                        checked={channel === "whatsapp"}
+                        onChange={() => {
+                          setChannel("whatsapp");
+                          setResult(null);
+                        }}
+                        className="sr-only"
+                      />
+                      <MessageCircle className="size-4" aria-hidden="true" />
+                      {t("whatsappOption")}
+                    </label>
+                    <label
+                      className={cn(
+                        "flex cursor-pointer items-center justify-center gap-2 rounded-lg border px-3 py-3 text-sm font-medium transition-colors",
+                        channel === "email"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "border-border/80 text-secondary hover:border-primary",
+                      )}
+                    >
+                      <input
+                        type="radio"
+                        name="channel"
+                        value="email"
+                        checked={channel === "email"}
+                        onChange={() => {
+                          setChannel("email");
+                          setResult(null);
+                        }}
+                        className="sr-only"
+                      />
+                      <Mail className="size-4" aria-hidden="true" />
+                      {t("emailOption")}
+                    </label>
+                  </div>
+                </fieldset>
+
                 <div>
                   <label htmlFor="booking-tour" className={labelClass}>
                     {t("tourLabel")}
@@ -254,14 +350,28 @@ export default function BookingSidebar({
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="bg-secondary group relative inline-flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full px-8 py-[14px]"
+                    disabled={submitting}
+                    className="bg-secondary group relative inline-flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full px-8 py-[14px] disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     <div className="bg-primary absolute inset-0 -translate-x-full rounded-full transition-transform duration-300 ease-out group-hover:translate-x-0" />
                     <span className="relative z-10 inline-flex items-center gap-2 text-base font-medium text-white">
-                      {t("submitButton")}
+                      {submitting ? t("sending") : t("submitButton")}
                       <Send className="size-4 -rotate-12" aria-hidden="true" />
                     </span>
                   </button>
+                  {result && (
+                    <p
+                      role="status"
+                      className={cn(
+                        "mt-3 text-center text-sm",
+                        result === "success"
+                          ? "text-green-700"
+                          : "text-red-600",
+                      )}
+                    >
+                      {t(result === "success" ? "success" : "error")}
+                    </p>
+                  )}
                 </div>
               </form>
             </div>

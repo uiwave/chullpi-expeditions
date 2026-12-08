@@ -179,7 +179,13 @@
         "whatsappLabel": "Número do WhatsApp",
         "messageLabel": "Mensagem",
         "messagePlaceholder": "Conte suas dúvidas ou necessidades especiais (opcional)",
-        "submitButton": "Enviar por WhatsApp",
+        "channelLabel": "Como você quer enviar sua consulta?",
+        "whatsappOption": "WhatsApp",
+        "emailOption": "E-mail",
+        "submitButton": "Enviar consulta",
+        "sending": "Enviando...",
+        "success": "Consulta enviada! Responderemos em breve.",
+        "error": "Não foi possível enviar a consulta. Tente novamente ou use o WhatsApp.",
         "closeAria": "Fechar formulário de reserva"
       },
       "additionals": "Serviços adicionais"
